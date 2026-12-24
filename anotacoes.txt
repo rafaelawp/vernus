@@ -2,4 +2,4 @@ codigoantigo.py é cobaia
 
 main.py não soletra
 
-testedoteste.py só interpreta a última palavra
+teste.py só interpreta a última palavra
