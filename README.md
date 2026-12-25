@@ -13,7 +13,9 @@
 Branches:
 
   com-llm-e-videos: versão principal.
+  
   sem-llm-e-videos: versão alternativa simplificada.
+  
   antigo: uma versão pertencente ao primeiro ano de desenvolvemento, sendo mais simples e um pouco mais leve.
 
 # Favor ler o README de cada branch.
